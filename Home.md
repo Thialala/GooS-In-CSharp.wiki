@@ -42,4 +42,4 @@ Create the following users:
 ## Chapter 11 Passing the First Test
 This chapter is to test the Walking Skeleton. Here is the definition reminder : A “walking skeleton” is an implementation of the thinnest possible slice of real functionality that we can automatically build, deploy, and test end-to-end.
 
-I enabled the  **Restore Nuget packages** feature. Once packages restored, you can run the first specflow scenario and see it pass :).
+I enabled the  **Restore Nuget packages** feature. Once packages restored, you can run the first specflow scenario and see it pass :) by right cliking on file **SingleItemJoin.feature** then **Run SpecFlow Scenarios**.
