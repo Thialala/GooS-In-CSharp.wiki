@@ -37,3 +37,8 @@ Create the following users:
 * [SpecFlow] (http://www.specflow.org/) : for Acceptances tests/BDD
 * [TestStack.White] (http://teststack.azurewebsites.net/white/index.html) for UI automation
 * [agsXMPP] (http://www.ag-software.net/agsxmpp-sdk/) library for XMPP (directly included in solution)
+
+## Chapter 11 Passing the First Test
+This chapter is to test the Walking Skeleton. Here is the definition reminder : A “walking skeleton” is an implementation of the thinnest possible slice of real functionality that we can automatically build, deploy, and test end-to-end.
+
+I enabled the  **Restore Nuget packages** feature. Once packages restored, you can run the first specflow scenario and see it pass :).
