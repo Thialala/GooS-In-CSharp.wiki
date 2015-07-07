@@ -30,7 +30,7 @@ Create the following users:
 * [Visual Studio Community 2013](https://www.visualstudio.com/en-us/news/vs2013-community-vs.aspx)
 * [NuGet Package Manager] (https://visualstudiogallery.msdn.microsoft.com/4ec1526c-4a8c-4a84-b702-b21a8f5293ca) 
 * [Resharper] (https://www.jetbrains.com/resharper/)
-*[SpecFlow extension] (https://visualstudiogallery.msdn.microsoft.com/9915524d-7fb0-43c3-bb3c-a8a14fbd40ee)
+* [SpecFlow extension] (https://visualstudiogallery.msdn.microsoft.com/9915524d-7fb0-43c3-bb3c-a8a14fbd40ee)
 
 ## Packages from Nuget and Third party dll
 * [NUnit] (http://www.nunit.org/) 
